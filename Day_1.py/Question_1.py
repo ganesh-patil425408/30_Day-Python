@@ -4,7 +4,7 @@
      If number is divisible by 5 print "Buzz"
      If diviible 3 and  5 print "FizzBuzz"
     otherwise print the number '''
-
+# comment
 
 
 number = int (input("Enter A Number : "))
